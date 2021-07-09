@@ -4,4 +4,4 @@ An list of supported server software for this plugin:
 - Paper
 - Tuinity
 - Airplane
-- [Purpur](https://purpur.pl3x.net/)
+- [Purpur](https://github.com/pl3xgaming/Purpur)
